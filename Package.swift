@@ -50,8 +50,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "JustRideSDK",
-            url: "https://sdk-artifactory.justride.com/artifactory/ios-artifacts/25.1.0/JustRideSDK.xcframework.zip",
-            checksum: "c2e955dd79117239359329aedb8d9492ad137b20c79387d69d40e654d6c38af7"
+            url: "https://sdk-artifactory.justride.com/artifactory/ios-artifacts/26.0.0-test1/JustRideSDK.xcframework.zip",
+            checksum: "5778c772fe4151f934dc1970b369ba5e56f9fc5b5fd4489b8c8b0a8716ef8772"
         )
     ]
 )
